@@ -19,7 +19,7 @@
     "nationality": "Indian",
     "publisherName": "Naazdeep Kaur",
     "sameAs": [
-      "www.linkedin.com/in/naazdeep-kaur",
+      "https://www.linkedin.com/in/naazdeep-kaur/",
       "https://github.com/naaz05"
     ]
   },
@@ -38,7 +38,7 @@
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "www.linkedin.com/in/naazdeep-kaur"
+        "url": "https://www.linkedin.com/in/naazdeep-kaur/"
       }
     ],
     "supportLink": {
@@ -74,7 +74,7 @@
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
+        "url": "https://www.linkedin.com/in/naazdeep-kaur/"
       },
       {
         "label": "Github",
