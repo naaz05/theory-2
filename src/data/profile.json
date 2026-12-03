@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Naazdeep Kaur - Freelance Digital Marketer & Graphic Designer",
+    "description": "I'm a digital marketer and graphic designer based in Edmonton, Canada, passionate about helping brands grow online. I specialize in SEO and content writing, and my primary tools include Google Analytics and SemRush.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,40 +11,34 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
+    "personName": "Naazdeep Kaur",
+    "jobTitle": "Freelance Digital Marketer & Graphic Designer",
     "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "location": "Edmonton",
+    "countryCode": "CA",
+    "nationality": "Indian",
+    "publisherName": "Naazdeep Kaur",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "www.linkedin.com/in/naazdeep-kaur",
+      "https://github.com/naaz05"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Naazdeep Kaur",
+    "summary": "a digital marketer and graphic designer focused on SEO, content writing and creative design",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/naaz05"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "www.linkedin.com/in/naazdeep-kaur"
       }
     ],
     "supportLink": {
@@ -54,42 +48,37 @@
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "portrait of Naazdeep Kaur"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Naaz, a digital marketer and graphic designer from Edmonton, Canada.",
+    "toolsIntro": "My primary tools and skills include:",
     "tools": [
-      "JavaScript",
-      "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "SEO",
+      "Content Writing",
+      "Google Analytics",
+      "SemRush",
+      "Graphic Design"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Beyond marketing, I'm passionate about design and creating content that connects with people and helps businesses grow.",
+    "approach": "I always choose the best tool and strategy for the job. My goal is to find the right solution for each project and client."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "kaurnaazdeep80@gmail.com",
+    "location": "Edmonton, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://github.com/naaz05"
       }
     ]
   },
@@ -101,7 +90,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Open to freelance projects"
   },
   "sections": {
     "schoolAssignment": {
